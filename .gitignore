@@ -1,0 +1,30 @@
+# Игнорируемые файлы
+
+# Временные файлы
+*.tmp
+*.log
+*.cache
+
+# Конфигурация с паролями
+config.php
+
+# Изображения (если большие)
+# images/*.jpg
+# images/*.png
+
+# Служебные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Вспомогательные скрипты (можно удалить после использования)
+update_images.php
+fix_encoding.php
+remove_duplicates.php
+update_cart_structure.php
